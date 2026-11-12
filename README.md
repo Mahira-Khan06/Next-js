@@ -1,2 +1,2 @@
 # Advanced_Frontend
-Includes - typescript, zustand, next js
+Includes - typescript, zustand, next js based projects
