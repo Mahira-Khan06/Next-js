@@ -8,7 +8,6 @@ const WORDS = [
   "travel", "silver", "flower", "gentle", "thread", "button", "autumn", "lemon",
   "bottle", "walk", "open", "near", "turn", "rain", "wind", "page", "kind",
   "name", "hand", "easy", "slow", "soft", "gold", "leaf", "bird", "seed", "Mahira", 
-  "Dharmesh", "Mohit", "Deepak", "Anshul", "Mahi", "Mimi"
 ];
 
 export function generateText(count = 120): string {
