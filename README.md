@@ -11,7 +11,7 @@ Every project is small on purpose (a weekend each) and targets one set of skills
 | #  | Project | Stack Focus | Description | Live Demo |
 |----|---------|-------------|-------------|-----------|
 | 01 | [Typing Speed Test](./01-typing-speed-test) | TypeScript, Zustand | Typing test with live WPM, accuracy and a timer. | [Live](https://typingspeedtest-delta.vercel.app/) |
-| 02 | [GitHub Profile Explorer](./02-github-profile-explorer) | TanStack Query, Zod | Search GitHub users with debounced search, caching and infinite scroll. | |
+| 02 | [GitHub Profile Explorer](./02-github-profile-explorer) | TanStack Query, Zod | Search GitHub users with debounced search, caching and infinite scroll. | [Live](https://githubprofileexplorer-taupe.vercel.app/) |
 | 03 | [Multi-step Form](./03-multi-step-form) | React Hook Form, Zod | Signup/checkout wizard with schema validation across steps. | |
 | 04 | [Animated Pricing Page](./04-animated-pricing-page) | Framer Motion, Tailwind | Landing and pricing page with scroll and layout animations. | |
 | 05 | [Link Shortener](./05-link-shortener) | Next.js, Prisma, Auth.js | Shorten URLs, redirect and track clicks behind a login. | |
