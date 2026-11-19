@@ -1,36 +1,22 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Multi-step Form
 
-## Getting Started
+Signup wizard with schema validation across steps. Built with Next.js, TypeScript, Tailwind CSS, React Hook Form and Zod.
 
-First, run the development server:
+## Setup
 
 ```bash
+npx create-next-app@14 multi-step-form --typescript --tailwind --eslint --app --no-src-dir --import-alias "@/*"
+cd multi-step-form
+npm install react-hook-form zod @hookform/resolvers
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Copy the files from this folder over the generated ones (same paths).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## How it works
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **One schema per step** (`lib/schemas.ts`): each step validates only its own fields, so you can't move forward with invalid data.
+- **Cross-field rule:** the account schema checks that both passwords match.
+- **Data kept between steps:** the wizard holds each step's values, so Back never loses what you typed.
+- **Final check:** on submit, all three steps are validated together with `signupSchema`.
+- **Accessible:** labelled inputs, `role="alert"` errors, `aria-invalid`, `aria-current` on the progress steps.
