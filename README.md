@@ -1,8 +1,10 @@
-# Advanced Frontend Projects
+# Next.js Projects
 
-A collection of mini projects built as the second stage of my frontend journey. After learning the fundamentals through [Mini Web Development Projects](#), this repository focuses on **production-style frontend engineering**: TypeScript, Next.js, state management, data fetching, testing, animations and offline-first apps.
+Deployed front-end projects built with **Next.js, TypeScript and Tailwind CSS**, each solving a problem real products have to handle: fast search with caching and infinite scroll, validated multi-step forms, polished motion design, and image-heavy pages served with incremental static regeneration.
 
-Every project is small on purpose (a weekend each) and targets one set of skills, so the whole repo adds up to a solid advanced foundation.
+Every project is live, so you can try it in the browser before reading any code. Under the hood you'll find typed data layers, schema validation at the boundaries, and responsive, accessible interfaces.
+
+This repo builds on the fundamentals in my [Mini Web Development Projects](https://github.com/Mahira-Khan06/Mini-Projects).
 
 ---
 
@@ -10,16 +12,11 @@ Every project is small on purpose (a weekend each) and targets one set of skills
 
 | #  | Project | Stack Focus | Description | Live Demo |
 |----|---------|-------------|-------------|-----------|
-| 01 | [Typing Speed Test](./01-typing-speed-test) | TypeScript, Zustand | Typing test with live WPM, accuracy and a timer. | [Live](https://typingspeedtest-delta.vercel.app/) |
-| 02 | [GitHub Profile Explorer](./02-github-profile-explorer) | TanStack Query, Zod | Search GitHub users with debounced search, caching and infinite scroll. | [Live](https://githubprofileexplorer-taupe.vercel.app/) |
-| 03 | [Multi-step Form](./03-multi-step-form) | React Hook Form, Zod | Signup/checkout wizard with schema validation across steps. | [Live](https://form-rho-amber.vercel.app/)|
-| 04 | [Animated Pricing Page](./04-animated-pricing-page) | Framer Motion, Tailwind | Landing and pricing page with scroll and layout animations. | [Live](https://kiln-flame.vercel.app/) |
-| 05 | [Link Shortener](./05-link-shortener) | Next.js, Prisma, Auth.js | Shorten URLs, redirect and track clicks behind a login. | |
-| 06 | [Polls App](./06-polls-app) | Next.js, Server Actions | Create and vote on polls with optimistic UI. | |
-| 07 | [Image Gallery](./07-image-gallery) | Next.js, ISR, `next/image` | Gallery powered by an image API with caching and dynamic routes. | [Live](https://image-gallery-seven-neon.vercel.app/) |
-| 08 | [Real-time Chat Room](./08-realtime-chat) | Socket.io, Zustand | Live chat with optimistic messages and reconnect handling. | |
-| 09 | [Command Palette](./09-command-palette) | Vitest, Testing Library | Accessible ⌘K palette with keyboard navigation and tests. | |
-| 10 | [Offline-first Habit Tracker](./10-habit-tracker-pwa) | PWA, IndexedDB, Zustand | Installable habit tracker that works without a connection. | |
+| 01 | [Typing Speed Test](./01_Typing_speed_test) | TypeScript, Zustand | Typing test with live WPM, accuracy and a timer. | [Live](https://typingspeedtest-delta.vercel.app/) |
+| 02 | [GitHub Profile Explorer](./02_github_profile_explorer) | TanStack Query, Zod | Search GitHub users with debounced search, caching and infinite scroll. | [Live](https://githubprofileexplorer-taupe.vercel.app/) |
+| 03 | [Multi-step Form](./03_multi_step_form) | React Hook Form, Zod | Signup/checkout wizard with schema validation across steps. | [Live](https://form-rho-amber.vercel.app/) |
+| 04 | [Animated Pricing Page](./04_animated_pricing_page) | Framer Motion, Tailwind | Landing and pricing page with scroll and layout animations. | [Live](https://kiln-flame.vercel.app/) |
+| 05 | [Image Gallery](./05_image_gallery) | Next.js, ISR, `next/image` | Gallery powered by an image API with caching and dynamic routes. | [Live](https://image-gallery-seven-neon.vercel.app/) |
 
 ---
 
@@ -28,15 +25,12 @@ Every project is small on purpose (a weekend each) and targets one set of skills
 Technologies used across the projects include:
 
 - **TypeScript** – Strict mode in every project, no `any`
-- **Next.js (App Router)** – Server and client components, Server Actions, route handlers, ISR
+- **Next.js (App Router)** – Server and client components, dynamic routes, ISR
 - **Tailwind CSS** – Utility-first styling and responsive design
-- **Zustand** – Lightweight global state, including `persist`
+- **Zustand** – Lightweight global state
 - **TanStack Query** – Server state, caching and infinite queries
 - **Zod + React Hook Form** – Schema validation and typed forms
-- **Prisma + Auth.js** – Database access and authentication
-- **Framer Motion** – Animations and gestures
-- **Socket.io** – Real-time communication
-- **Vitest + Testing Library** – Unit and component testing
+- **Framer Motion** – Scroll and layout animations
 
 *The stack varies between individual projects.*
 
@@ -46,12 +40,12 @@ Technologies used across the projects include:
 
 | Area | Concepts |
 |------|----------|
-| Type safety | Strict TypeScript, generics, Zod inference, typed API layers |
-| Rendering | SSR, SSG, ISR, streaming, `loading.tsx`, server vs client components |
-| Data | Caching, optimistic updates, revalidation, infinite scroll |
-| State | Global stores, selectors, persisted state, derived state |
-| Quality | Accessibility (ARIA, focus management), testing, Lighthouse |
-| Platform | PWA, service workers, IndexedDB, WebSockets |
+| Type safety | Strict TypeScript, Zod inference, typed API layers |
+| Rendering | SSG, ISR, dynamic routes, server vs client components |
+| Data | Caching, debouncing, infinite scroll, revalidation |
+| State | Global stores, selectors, derived state |
+| Forms | Multi-step validation with schemas |
+| Animation | Scroll reveals, shared layout transitions |
 
 ---
 
@@ -59,16 +53,12 @@ Technologies used across the projects include:
 
 ```bash
 # Clone the repository
-git clone https://github.com/<your-username>/advanced-frontend-projects.git
+git clone https://github.com/Mahira-Khan06/Next-js.git
 
 # Open a project
-cd advanced-frontend-projects/01-typing-speed-test
+cd Next-js/01_Typing_speed_test
 
 # Install dependencies and start
 npm install
 npm run dev
 ```
-
-Each project has its own `README.md` with setup steps and any required environment variables (see `.env.example`).
-
----
