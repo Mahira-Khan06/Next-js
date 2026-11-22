@@ -16,7 +16,7 @@ Every project is small on purpose (a weekend each) and targets one set of skills
 | 04 | [Animated Pricing Page](./04-animated-pricing-page) | Framer Motion, Tailwind | Landing and pricing page with scroll and layout animations. | [Live](https://kiln-flame.vercel.app/) |
 | 05 | [Link Shortener](./05-link-shortener) | Next.js, Prisma, Auth.js | Shorten URLs, redirect and track clicks behind a login. | |
 | 06 | [Polls App](./06-polls-app) | Next.js, Server Actions | Create and vote on polls with optimistic UI. | |
-| 07 | [Image Gallery](./07-image-gallery) | Next.js, ISR, `next/image` | Gallery powered by an image API with caching and dynamic routes. | |
+| 07 | [Image Gallery](./07-image-gallery) | Next.js, ISR, `next/image` | Gallery powered by an image API with caching and dynamic routes. | [Live](https://image-gallery-seven-neon.vercel.app/) |
 | 08 | [Real-time Chat Room](./08-realtime-chat) | Socket.io, Zustand | Live chat with optimistic messages and reconnect handling. | |
 | 09 | [Command Palette](./09-command-palette) | Vitest, Testing Library | Accessible ⌘K palette with keyboard navigation and tests. | |
 | 10 | [Offline-first Habit Tracker](./10-habit-tracker-pwa) | PWA, IndexedDB, Zustand | Installable habit tracker that works without a connection. | |
